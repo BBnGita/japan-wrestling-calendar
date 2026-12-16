@@ -1,0 +1,29 @@
+[
+  {
+    "promotion": "プロレスリング・ノア",
+    "schedule_url": "https://www.noah.co.jp/schedule/",
+    "status": "review_required",
+    "terms_reviewed": false,
+    "commercial_republication_permission": "未確認",
+    "robots_reviewed": false,
+    "notes": "公式スケジュールを候補として調査。自動取得・再公開は許諾条件確認後。"
+  },
+  {
+    "promotion": "全日本プロレス",
+    "schedule_url": "https://www.all-japan.co.jp/events/",
+    "status": "review_required",
+    "terms_reviewed": false,
+    "commercial_republication_permission": "未確認",
+    "robots_reviewed": false,
+    "notes": "公式スケジュールを候補として調査。自動取得・再公開は許諾条件確認後。"
+  },
+  {
+    "promotion": "DDTプロレスリング",
+    "schedule_url": "https://www.ddtpro.jp/schedules",
+    "status": "review_required",
+    "terms_reviewed": false,
+    "commercial_republication_permission": "未確認",
+    "robots_reviewed": false,
+    "notes": "公式スケジュールを候補として調査。自動取得・再公開は許諾条件確認後。"
+  }
+]\n

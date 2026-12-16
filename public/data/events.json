@@ -1,0 +1,17 @@
+[
+  {
+    "event_id": "sample-noah-2027-01-01",
+    "promotion": "サンプル団体（架空）",
+    "event_name": "サンプル大会（画面確認用）",
+    "event_date": "2027-01-01",
+    "open_time": "17:30",
+    "start_time": "18:30",
+    "venue": "サンプル会場",
+    "prefecture": "東京都",
+    "status": "scheduled",
+    "official_url": "",
+    "source_name": "sample",
+    "last_seen_at": "",
+    "sample": true
+  }
+]\n

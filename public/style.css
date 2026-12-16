@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+:root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #202434; background: #f5f6fa; }
+body { margin: 0; }
+.site-header { padding: 36px max(20px, calc((100% - 1100px)/2)); background: #18213b; color: white; }
+.site-header h1 { margin: 6px 0; font-size: clamp(1.7rem, 4vw, 2.6rem); }
+.site-header p { margin-bottom: 0; }
+.eyebrow { letter-spacing: .15em; font-size: .75rem; opacity: .8; }
+main { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.notice { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px; border: 1px solid #e7c76b; background: #fff8df; border-radius: 10px; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 22px 0 14px; }
+.toolbar h2 { margin: 0; }
+button, select { font: inherit; padding: 9px 12px; border: 1px solid #ccd1dd; border-radius: 8px; background: white; }
+.filters { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 14px; }
+.filters label { display: flex; align-items: center; gap: 8px; }
+.calendar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-top: 1px solid #dce0e8; border-left: 1px solid #dce0e8; background: white; }
+.day-name, .day-cell { min-height: 94px; padding: 8px; border-right: 1px solid #dce0e8; border-bottom: 1px solid #dce0e8; }
+.day-name { min-height: auto; text-align: center; font-weight: 700; background: #edf0f6; }
+.day-cell.outside { background: #f7f8fb; color: #a0a5b2; }
+.day-number { font-weight: 700; }
+.event-chip { display: block; margin-top: 5px; padding: 4px 6px; border-radius: 5px; background: #e8edff; color: #253b82; font-size: .78rem; overflow-wrap: anywhere; }
+.section-title { margin-top: 30px; }
+.event-list { display: grid; gap: 10px; }
+.event-card { padding: 14px; background: white; border: 1px solid #e0e3eb; border-radius: 10px; }
+.event-card h3 { margin: 0 0 6px; font-size: 1rem; }
+.event-card p { margin: 4px 0; color: #555d70; }
+.event-card a { color: #244aab; }
+footer { padding: 24px 16px; text-align: center; color: #697184; font-size: .85rem; }
+@media (max-width: 640px) {
+  .day-name, .day-cell { padding: 4px; min-height: 76px; font-size: .8rem; }
+  .event-chip { font-size: .68rem; padding: 3px; }
+  .filters label { width: 100%; justify-content: space-between; }
+  .filters select { max-width: 65%; }
+}
