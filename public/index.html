@@ -3,35 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="日本全国のプロレス大会情報を探すためのカレンダー（開発初期版）。">
+  <meta name="description" content="日本全国のプロレス大会日程を確認できるカレンダー">
   <title>日本プロレス大会カレンダー</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <p class="eyebrow">WRESTLING EVENT GUIDE</p>
+    <p class="eyebrow">JAPAN WRESTLING CALENDAR</p>
     <h1>日本プロレス大会カレンダー</h1>
-    <p>全国の大会情報を横断して探せるサービスを目指して開発中です。</p>
+    <p>全国のプロレス大会日程を確認できます。</p>
   </header>
+
   <main>
-    <section class="notice">
-      <strong>開発中のプレビュー</strong>
-      <span>表示されるサンプル大会は架空データです。実際の開催情報ではありません。</span>
-    </section>
-    <section class="toolbar" aria-label="カレンダー操作">
+    <section class="toolbar">
       <button id="prevMonth" type="button">‹ 前月</button>
       <h2 id="monthLabel"></h2>
       <button id="nextMonth" type="button">翌月 ›</button>
     </section>
+
     <section class="filters">
-      <label>団体で絞り込み <select id="promotionFilter"><option value="">すべて</option></select></label>
-      <label>都道府県で絞り込み <select id="prefectureFilter"><option value="">すべて</option></select></label>
+      <label>
+        団体で絞り込み
+        <select id="promotionFilter">
+          <option value="">すべて</option>
+        </select>
+      </label>
+
+      <label>
+        都道府県で絞り込み（複数選択可）
+        <select id="prefectureFilter" multiple size="6">
+        </select>
+      </label>
+
+      <p>複数選択する場合は Ctrl キーを押しながら選択してください。</p>
     </section>
-    <section id="calendar" class="calendar" aria-label="月間カレンダー"></section>
+
+    <section id="calendar" class="calendar"></section>
+
     <h2 class="section-title">大会一覧</h2>
     <div id="eventList" class="event-list"></div>
   </main>
-  <footer>大会情報の正式な掲載は、各情報源の利用条件を確認した後に開始します。</footer>
+
+  <footer>
+    掲載情報は公式サイトへのリンクとともに表示しています。
+  </footer>
+
   <script src="app.js"></script>
 </body>
 </html>
